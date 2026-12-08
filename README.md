@@ -66,7 +66,7 @@ flowchart LR
 | Load switch | U13 |
 | Terminal block | KF301-5.0-3P (U6) |
 | Storage | U5, 32 Mbit SPI NOR (PY25Q32HB-SUH-IR) |
-| Crystals | 12 MHz / 24 MHz |
+| Crystals | 24 MHz |
 | Display interface | FPC2, 0.5 mm 18-pin, DSI + capacitive touch (not enabled in firmware by default; reserved) |
 | Serial ports | UART1 / UART2 / UART3 via U8 / U9 / U10 (XH2.54-5P); DEBUG-UART |
 | PCB | 4 layers, 59.3 × 53.7 mm, layout name PCB3 |

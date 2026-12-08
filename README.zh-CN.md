@@ -66,7 +66,7 @@ flowchart LR
 | 负载开关 | U13 |
 | 接线端子 | KF301-5.0-3P（U6） |
 | 存储 | U5，32Mbit SPI NOR（PY25Q32HB-SUH-IR） |
-| 晶振 | 12MHz / 24MHz |
+| 晶振 | 24MHz                                                        |
 | 显示接口 | FPC2，0.5mm 18Pin，DSI + 电容触摸（固件默认未启用，预留） |
 | 串口 | UART1 / UART2 / UART3，经 U8 / U9 / U10（XH2.54-5P）引出；DEBUG-UART |
 | PCB | 4 层，59.3 × 53.7 mm，版图名 PCB3 |
