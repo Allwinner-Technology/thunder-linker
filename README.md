@@ -4,7 +4,9 @@
 
 ThunderLinker is the control peripheral for ThunderWorkbench. ThunderWorkbench sits between the AI orchestration entry point and desktop development boards, wrapping multiple serial ports, ADB, flashing, and power control into a unified interface. Its software layer already covers serial interaction and command dispatch, but power-cycle recovery after a system deadlock, power measurement, and multi-port serial wiring still require physical access. ThunderLinker integrates multiple serial ports, controlled power relays, real-time power monitoring, and USB expansion onto a single open-source board. It connects to the host through a single Type-C cable and is coordinated by ThunderWorkbench and AI agents.
 
-[![License: CERN-OHL-P-2.0](https://img.shields.io/badge/License-CERN--OHL--P--2.0-blue.svg)](LICENSE)![MCU: Allwinner F101](https://img.shields.io/badge/MCU-Allwinner%20F101-orange)![PCB: 4-layer](https://img.shields.io/badge/PCB-4--layer-green)![EDA: EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1e88e5)
+[![License: CERN-OHL-P-2.0](https://img.shields.io/badge/License-CERN--OHL--P--2.0-blue.svg)](LICENSE)&emsp;![MCU: Allwinner F101](https://img.shields.io/badge/MCU-Allwinner%20F101-orange)&emsp;![PCB: 4-layer](https://img.shields.io/badge/PCB-4--layer-green)&emsp;![EDA: EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1e88e5)
+
+![image-20261208112401076](figures/image-20261208112401076.png)
 
 ## Overview
 

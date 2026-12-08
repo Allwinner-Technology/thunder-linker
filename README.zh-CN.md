@@ -4,7 +4,9 @@
 
 ThunderLinker 是 ThunderWorkbench 的控制外设，ThunderWorkbench 位于 AI 调度入口与桌面开发板之间，将多路串口、ADB、烧录与功耗控制封装为统一接口，ThunderWorkbench 软件层已覆盖串口交互与指令调度，但系统死锁后的断电复位、功耗采集及多路串口布线仍依赖物理接入。ThunderLinker 将多路串口、受控供电继电器、实时功耗监测与 USB 拓展集成于单块开源硬件，通过一根 Type-C 线缆接入主机，由 ThunderWorkbench 与 AI Agent 统一调度。
 
-[![License: CERN-OHL-P-2.0](https://img.shields.io/badge/License-CERN--OHL--P--2.0-blue.svg)](LICENSE)![MCU: Allwinner F101](https://img.shields.io/badge/MCU-Allwinner%20F101-orange)![PCB: 4-layer](https://img.shields.io/badge/PCB-4--layer-green)![EDA: EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1e88e5)
+[![License: CERN-OHL-P-2.0](https://img.shields.io/badge/License-CERN--OHL--P--2.0-blue.svg)](LICENSE)&emsp;![MCU: Allwinner F101](https://img.shields.io/badge/MCU-Allwinner%20F101-orange)&emsp;![PCB: 4-layer](https://img.shields.io/badge/PCB-4--layer-green)&emsp;![EDA: EasyEDA Pro](https://img.shields.io/badge/EDA-EasyEDA%20Pro-1e88e5)
+
+![image-20261208112401076](figures/image-20261208112401076.png)
 
 ## 项目简介
 
